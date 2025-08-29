@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "579015052041",
+    "project_id": "login-dsm",
+    "storage_bucket": "login-dsm.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:579015052041:android:31f4aebd46ba0dfdb4e1d8",
+        "android_client_info": {
+          "package_name": "sv.edu.udb.login_firebase"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "579015052041-8btooi9f22jvugiknbqj7m53b8bd67kh.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCXrTHvep_sydZcK6GhtdbKznISXVP77ug"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "579015052041-8btooi9f22jvugiknbqj7m53b8bd67kh.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
